@@ -1,0 +1,17 @@
+.App{
+  font-family:Arial,Helvetica,sans-serif;
+  background-color:#bbc;
+  min-height: 100vh;
+  color:#ffbbbb;
+}
+nav{
+  background-color:#559898ba;
+  margin: auto;
+  padding: 1rem 2rem;
+}
+  nav ul{
+    display: flex;
+    gap:2rem;
+    List-style: none;
+    padding: 0px;
+}
